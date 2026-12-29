@@ -1,0 +1,213 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+				<title>Lumina | Creative Image Gallery</title>
+
+				<link rel="stylesheet" href="GalleryStyle.css">
+
+					<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+	<body>
+
+		<header class="navbar">
+			<a href="#" class="logo">
+				LUMINA<span>.</span>
+			</a>
+
+			<nav>
+				<a href="#home">Home</a>
+				<a href="#gallery">Gallery</a>
+				<a href="#about">About</a>
+			</nav>
+
+			<a href="#gallery" class="nav-button">Explore ↗</a>
+		</header>
+
+		<section class="hero" id="home">
+
+			<div class="hero-content">
+
+				<p class="eyebrow">A COLLECTION OF VISUAL STORIES</p>
+
+				<h1>
+					Discover the<br>
+						Art of <span>Visuals.</span>
+					</h1>
+
+				<p class="hero-description">
+					Explore a curated collection of beautiful photographs
+					capturing nature, architecture, travel and everyday moments.
+				</p>
+
+				<a href="#gallery" class="primary-btn">
+					Explore Gallery ↗
+				</a>
+
+			</div>
+
+			<div class="hero-decoration">
+				<div class="hero-image">
+					<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900"
+						 alt="Beautiful mountain landscape">
+					</div>
+
+				<div class="image-label">
+					<span>01 / FEATURED</span>
+					<strong>Nature Collection</strong>
+				</div>
+			</div>
+
+		</section>
+
+		<section class="gallery-section" id="gallery">
+
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">EXPLORE OUR COLLECTION</p>
+					<h2>
+						Visual <span>Gallery</span>
+					</h2>
+				</div>
+
+				<p class="gallery-count">A WORLD OF INSPIRATION</p>
+			</div>
+
+			<div class="gallery-controls">
+
+				<div class="filter-buttons">
+					<button class="filter-btn active" data-filter="all">All</button>
+					<button class="filter-btn" data-filter="nature">Nature</button>
+					<button class="filter-btn" data-filter="architecture">Architecture</button>
+					<button class="filter-btn" data-filter="travel">Travel</button>
+					<button class="filter-btn" data-filter="animals">Animals</button>
+				</div>
+
+				<input type="text" id="searchInput"
+					   placeholder="Search images...">
+
+				</div>
+
+			<div class="gallery-grid">
+
+				<div class="gallery-item" data-category="nature" data-title="Mountain Landscape">
+					<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=700" alt="Mountain landscape">
+						<div class="image-overlay">
+							<span>NATURE</span>
+							<h3>Mountain Escape</h3>
+						</div>
+					</div>
+
+				<div class="gallery-item" data-category="architecture" data-title="Modern Architecture">
+					<img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=700" alt="Modern architecture">
+						<div class="image-overlay">
+							<span>ARCHITECTURE</span>
+							<h3>Modern Lines</h3>
+						</div>
+					</div>
+
+				<div class="gallery-item" data-category="travel" data-title="Beautiful Beach">
+					<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700" alt="Beautiful beach">
+						<div class="image-overlay">
+							<span>TRAVEL</span>
+							<h3>Ocean Dreams</h3>
+						</div>
+					</div>
+
+				<div class="gallery-item" data-category="animals" data-title="Wildlife Fox">
+					<img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=700" alt="Fox wildlife">
+						<div class="image-overlay">
+							<span>ANIMALS</span>
+							<h3>Wild Beauty</h3>
+						</div>
+					</div>
+
+				<div class="gallery-item" data-category="nature" data-title="Green Forest">
+					<img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=700" alt="Green forest">
+						<div class="image-overlay">
+							<span>NATURE</span>
+							<h3>Forest Journey</h3>
+						</div>
+					</div>
+
+				<div class="gallery-item" data-category="travel" data-title="Mountain Lake">
+					<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=700" alt="Mountain lake">
+						<div class="image-overlay">
+							<span>TRAVEL</span>
+							<h3>Peaceful Escape</h3>
+						</div>
+					</div>
+
+				<div class="gallery-item" data-category="architecture" data-title="City Building">
+					<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=700" alt="City building">
+						<div class="image-overlay">
+							<span>ARCHITECTURE</span>
+							<h3>Urban Stories</h3>
+						</div>
+					</div>
+
+				<div class="gallery-item" data-category="animals" data-title="Beautiful Bird">
+					<img src="https://images.unsplash.com/photo-1444464666168-49d633b86797?w=700" alt="Beautiful bird">
+						<div class="image-overlay">
+							<span>ANIMALS</span>
+							<h3>Nature's Wings</h3>
+						</div>
+					</div>
+
+			</div>
+
+			<p class="no-results" id="noResults">
+				No images found. Try another search.
+			</p>
+
+		</section>
+
+		<section class="about-section" id="about">
+
+			<p class="eyebrow">OUR CREATIVE SPACE</p>
+
+			<h2>
+				Every Image Tells<br>
+					a <span>Story.</span>
+				</h2>
+
+			<p>
+				Lumina is a creative image gallery designed to make
+				visual exploration simple, beautiful and enjoyable.
+			</p>
+
+		</section>
+
+		<footer>
+			<a href="#" class="logo">
+				LUMINA<span>.</span>
+			</a>
+
+			<p>© 2026 Lumina Creative Gallery. All rights reserved.</p>
+
+			<a href="#home">Back to Top ↑</a>
+		</footer>
+
+		<!-- IMAGE PREVIEW -->
+		<div class="lightbox" id="lightbox">
+
+			<button class="close-btn" id="closeLightbox">&times;</button>
+
+			<button class="lightbox-arrow prev-btn" id="prevImage">❮</button>
+
+			<div class="lightbox-content">
+				<img src="" id="lightboxImage" alt="Selected gallery image">
+					<p id="lightboxCaption"></p>
+				</div>
+
+			<button class="lightbox-arrow next-btn" id="nextImage">❯</button>
+
+		</div>
+
+		<script src="GalleryScript.js"></script>
+
+	</body>
+</html>
